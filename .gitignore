@@ -16,6 +16,8 @@ xcuserdata/
 *.provisionprofile
 
 # Local tools and diagnostics
+/.agents/
+/.codex/
 *.xcresult
 *.log
 
