@@ -1,0 +1,556 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0020010000000000000001 /* HeartDeskApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010010000000000000001 /* HeartDeskApp.swift */; };
+		AA0020020000000000000002 /* CompanionAppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010020000000000000002 /* CompanionAppView.swift */; };
+		AA0020070000000000000007 /* HealthDomain.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010100000000000000010 /* HealthDomain.swift */; };
+		AA0020090000000000000009 /* HealthDomain.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010100000000000000010 /* HealthDomain.swift */; };
+		AA0020100000000000000010 /* HealthDomainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010110000000000000011 /* HealthDomainTests.swift */; };
+		AA0020110000000000000011 /* HealthStateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010120000000000000012 /* HealthStateStore.swift */; };
+		AA0020130000000000000013 /* HealthStateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010120000000000000012 /* HealthStateStore.swift */; };
+		AA0020190000000000000019 /* Build2MockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010140000000000000014 /* Build2MockData.swift */; };
+		AA0020200000000000000020 /* AppKeychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010150000000000000015 /* AppKeychain.swift */; };
+		AA0020220000000000000022 /* AppKeychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010150000000000000015 /* AppKeychain.swift */; };
+		AA0020230000000000000023 /* HealthStateStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010160000000000000016 /* HealthStateStoreTests.swift */; };
+		AA0020240000000000000024 /* GoogleHealthOAuth.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010170000000000000017 /* GoogleHealthOAuth.swift */; };
+		AA0020250000000000000025 /* GoogleHealthOAuth.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010170000000000000017 /* GoogleHealthOAuth.swift */; };
+		AA0020260000000000000026 /* GoogleHealthClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010180000000000000018 /* GoogleHealthClient.swift */; };
+		AA0020270000000000000027 /* GoogleHealthClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010180000000000000018 /* GoogleHealthClient.swift */; };
+		AA0020280000000000000028 /* CompanionAppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010190000000000000019 /* CompanionAppModel.swift */; };
+		AA0020290000000000000029 /* Build3GoogleHealthTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010200000000000000020 /* Build3GoogleHealthTests.swift */; };
+		AA0020300000000000000030 /* CompanionAppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010190000000000000019 /* CompanionAppModel.swift */; };
+		AA0020310000000000000031 /* HealthSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010220000000000000022 /* HealthSync.swift */; };
+		AA0020330000000000000033 /* HealthSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010220000000000000022 /* HealthSync.swift */; };
+		AA0020360000000000000036 /* Build4SyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010230000000000000023 /* Build4SyncTests.swift */; };
+		AA0020370000000000000037 /* AppLifecycle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010240000000000000024 /* AppLifecycle.swift */; };
+		AA0020380000000000000038 /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010250000000000000025 /* AppPreferences.swift */; };
+		AA0020390000000000000039 /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010250000000000000025 /* AppPreferences.swift */; };
+		AA0020400000000000000040 /* MenuBarHealthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010260000000000000026 /* MenuBarHealthView.swift */; };
+		AA0020410000000000000041 /* HealthStateObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010270000000000000027 /* HealthStateObserver.swift */; };
+		AA0020420000000000000042 /* HealthStateObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010270000000000000027 /* HealthStateObserver.swift */; };
+		AA0020430000000000000043 /* HealthPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010280000000000000028 /* HealthPresentation.swift */; };
+		AA0020450000000000000045 /* HealthPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010280000000000000028 /* HealthPresentation.swift */; };
+		AA0020460000000000000046 /* Build45MenuBarTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010290000000000000029 /* Build45MenuBarTests.swift */; };
+		AA0020470000000000000047 /* AppLifecycle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010240000000000000024 /* AppLifecycle.swift */; };
+		AA0020500000000000000050 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0010320000000000000032 /* Assets.xcassets */; };
+		AA0020510000000000000051 /* HealthDataExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010330000000000000033 /* HealthDataExport.swift */; };
+		AA0020520000000000000052 /* HealthDataExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010330000000000000033 /* HealthDataExport.swift */; };
+		AA0020530000000000000053 /* HealthDataExportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010340000000000000034 /* HealthDataExportTests.swift */; };
+		DB00000000000000000000C9 /* DashboardHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB0000000000000000000065 /* DashboardHistory.swift */; };
+		DB00000000000000000000CA /* DashboardHistoryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB0000000000000000000066 /* DashboardHistoryModel.swift */; };
+		DB000000000000000000012D /* DashboardHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB0000000000000000000065 /* DashboardHistory.swift */; };
+		DB000000000000000000012E /* DashboardHistoryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB0000000000000000000066 /* DashboardHistoryModel.swift */; };
+		DB0000000000000000000190 /* MenuBarHealthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010260000000000000026 /* MenuBarHealthView.swift */; };
+		DB0000000000000000000191 /* CompanionAppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010020000000000000002 /* CompanionAppView.swift */; };
+		DB00000000000000000001F5 /* DashboardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB00000000000000000001F4 /* DashboardTests.swift */; };
+		FC0000000000000000000101 /* HealthPanelModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000001 /* HealthPanelModel.swift */; };
+		FC0000000000000000000102 /* HealthPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000002 /* HealthPanelView.swift */; };
+		FC0000000000000000000103 /* HealthPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000003 /* HealthPanelController.swift */; };
+		FC0000000000000000000201 /* HealthPanelModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000001 /* HealthPanelModel.swift */; };
+		FC0000000000000000000202 /* HealthPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000002 /* HealthPanelView.swift */; };
+		FC0000000000000000000203 /* HealthPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000003 /* HealthPanelController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA0000060000000000000006 /* HeartDesk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HeartDesk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000080000000000000008 /* HeartDeskTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HeartDeskTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0010010000000000000001 /* HeartDeskApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartDeskApp.swift; sourceTree = "<group>"; };
+		AA0010020000000000000002 /* CompanionAppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionAppView.swift; sourceTree = "<group>"; };
+		AA0010030000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA0010040000000000000004 /* HeartDeskApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HeartDeskApp.entitlements; sourceTree = "<group>"; };
+		AA0010100000000000000010 /* HealthDomain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDomain.swift; sourceTree = "<group>"; };
+		AA0010110000000000000011 /* HealthDomainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDomainTests.swift; sourceTree = "<group>"; };
+		AA0010120000000000000012 /* HealthStateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthStateStore.swift; sourceTree = "<group>"; };
+		AA0010140000000000000014 /* Build2MockData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Build2MockData.swift; sourceTree = "<group>"; };
+		AA0010150000000000000015 /* AppKeychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppKeychain.swift; sourceTree = "<group>"; };
+		AA0010160000000000000016 /* HealthStateStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthStateStoreTests.swift; sourceTree = "<group>"; };
+		AA0010170000000000000017 /* GoogleHealthOAuth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleHealthOAuth.swift; sourceTree = "<group>"; };
+		AA0010180000000000000018 /* GoogleHealthClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleHealthClient.swift; sourceTree = "<group>"; };
+		AA0010190000000000000019 /* CompanionAppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionAppModel.swift; sourceTree = "<group>"; };
+		AA0010200000000000000020 /* Build3GoogleHealthTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Build3GoogleHealthTests.swift; sourceTree = "<group>"; };
+		AA0010210000000000000021 /* Config/GoogleHealth.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/GoogleHealth.xcconfig; sourceTree = SOURCE_ROOT; };
+		AA0010220000000000000022 /* HealthSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSync.swift; sourceTree = "<group>"; };
+		AA0010230000000000000023 /* Build4SyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Build4SyncTests.swift; sourceTree = "<group>"; };
+		AA0010240000000000000024 /* AppLifecycle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLifecycle.swift; sourceTree = "<group>"; };
+		AA0010250000000000000025 /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
+		AA0010260000000000000026 /* MenuBarHealthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarHealthView.swift; sourceTree = "<group>"; };
+		AA0010270000000000000027 /* HealthStateObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthStateObserver.swift; sourceTree = "<group>"; };
+		AA0010280000000000000028 /* HealthPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthPresentation.swift; sourceTree = "<group>"; };
+		AA0010290000000000000029 /* Build45MenuBarTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Build45MenuBarTests.swift; sourceTree = "<group>"; };
+		AA0010320000000000000032 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA0010330000000000000033 /* HealthDataExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDataExport.swift; sourceTree = "<group>"; };
+		AA0010340000000000000034 /* HealthDataExportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDataExportTests.swift; sourceTree = "<group>"; };
+		DB0000000000000000000065 /* DashboardHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardHistory.swift; sourceTree = "<group>"; };
+		DB0000000000000000000066 /* DashboardHistoryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardHistoryModel.swift; sourceTree = "<group>"; };
+		DB00000000000000000001F4 /* DashboardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardTests.swift; sourceTree = "<group>"; };
+		FC0000000000000000000001 /* HealthPanelModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthPanelModel.swift; sourceTree = "<group>"; };
+		FC0000000000000000000002 /* HealthPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthPanelView.swift; sourceTree = "<group>"; };
+		FC0000000000000000000003 /* HealthPanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthPanelController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA0040050000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0040090000000000000009 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000020000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				AA0000040000000000000004 /* HeartDeskApp */,
+				AA0000100000000000000010 /* HeartDeskTests */,
+				AA0000030000000000000003 /* Products */,
+				AA0010210000000000000021 /* Config/GoogleHealth.xcconfig */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000030000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000060000000000000006 /* HeartDesk.app */,
+				AA0000080000000000000008 /* HeartDeskTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA0000040000000000000004 /* HeartDeskApp */ = {
+			isa = PBXGroup;
+			children = (
+				DB0000000000000000000065 /* DashboardHistory.swift */,
+				DB0000000000000000000066 /* DashboardHistoryModel.swift */,
+				AA0010270000000000000027 /* HealthStateObserver.swift */,
+				AA0010260000000000000026 /* MenuBarHealthView.swift */,
+				AA0010250000000000000025 /* AppPreferences.swift */,
+				AA0010240000000000000024 /* AppLifecycle.swift */,
+				AA0010010000000000000001 /* HeartDeskApp.swift */,
+				FC0000000000000000000003 /* HealthPanelController.swift */,
+				FC0000000000000000000002 /* HealthPanelView.swift */,
+				FC0000000000000000000001 /* HealthPanelModel.swift */,
+				AA0010020000000000000002 /* CompanionAppView.swift */,
+				AA0010190000000000000019 /* CompanionAppModel.swift */,
+				AA0010330000000000000033 /* HealthDataExport.swift */,
+				AA0010170000000000000017 /* GoogleHealthOAuth.swift */,
+				AA0010180000000000000018 /* GoogleHealthClient.swift */,
+				AA0010280000000000000028 /* HealthPresentation.swift */,
+				AA0010100000000000000010 /* HealthDomain.swift */,
+				AA0010120000000000000012 /* HealthStateStore.swift */,
+				AA0010150000000000000015 /* AppKeychain.swift */,
+				AA0010220000000000000022 /* HealthSync.swift */,
+				AA0010030000000000000003 /* Info.plist */,
+				AA0010320000000000000032 /* Assets.xcassets */,
+				AA0010040000000000000004 /* HeartDeskApp.entitlements */,
+			);
+			path = HeartDeskApp;
+			sourceTree = "<group>";
+		};
+		AA0000100000000000000010 /* HeartDeskTests */ = {
+			isa = PBXGroup;
+			children = (
+				DB00000000000000000001F4 /* DashboardTests.swift */,
+				AA0010290000000000000029 /* Build45MenuBarTests.swift */,
+				AA0010340000000000000034 /* HealthDataExportTests.swift */,
+				AA0010110000000000000011 /* HealthDomainTests.swift */,
+				AA0010140000000000000014 /* Build2MockData.swift */,
+				AA0010160000000000000016 /* HealthStateStoreTests.swift */,
+				AA0010200000000000000020 /* Build3GoogleHealthTests.swift */,
+				AA0010230000000000000023 /* Build4SyncTests.swift */,
+			);
+			path = HeartDeskTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0030010000000000000001 /* HeartDesk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0060020000000000000002 /* Build configuration list for PBXNativeTarget "HeartDesk" */;
+			buildPhases = (
+				AA0040010000000000000001 /* Sources */,
+				AA0040050000000000000005 /* Frameworks */,
+				AA0040030000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HeartDesk;
+			productName = HeartDesk;
+			productReference = AA0000060000000000000006 /* HeartDesk.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA0030030000000000000003 /* HeartDeskTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0060040000000000000004 /* Build configuration list for PBXNativeTarget "HeartDeskTests" */;
+			buildPhases = (
+				AA0040080000000000000008 /* Sources */,
+				AA0040090000000000000009 /* Frameworks */,
+				AA0040100000000000000010 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HeartDeskTests;
+			productName = HeartDeskTests;
+			productReference = AA0000080000000000000008 /* HeartDeskTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					AA0030010000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = AA0060010000000000000001 /* Build configuration list for PBXProject "HeartDesk" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA0000020000000000000002;
+			productRefGroup = AA0000030000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0030010000000000000001 /* HeartDesk */,
+				AA0030030000000000000003 /* HeartDeskTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA0040030000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0020500000000000000050 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0040100000000000000010 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA0040010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB00000000000000000000C9 /* DashboardHistory.swift in Sources */,
+				DB00000000000000000000CA /* DashboardHistoryModel.swift in Sources */,
+				AA0020430000000000000043 /* HealthPresentation.swift in Sources */,
+				AA0020410000000000000041 /* HealthStateObserver.swift in Sources */,
+				AA0020400000000000000040 /* MenuBarHealthView.swift in Sources */,
+				FC0000000000000000000103 /* HealthPanelController.swift in Sources */,
+				FC0000000000000000000102 /* HealthPanelView.swift in Sources */,
+				FC0000000000000000000101 /* HealthPanelModel.swift in Sources */,
+				AA0020380000000000000038 /* AppPreferences.swift in Sources */,
+				AA0020370000000000000037 /* AppLifecycle.swift in Sources */,
+				AA0020010000000000000001 /* HeartDeskApp.swift in Sources */,
+				AA0020020000000000000002 /* CompanionAppView.swift in Sources */,
+				AA0020280000000000000028 /* CompanionAppModel.swift in Sources */,
+				AA0020510000000000000051 /* HealthDataExport.swift in Sources */,
+				AA0020240000000000000024 /* GoogleHealthOAuth.swift in Sources */,
+				AA0020260000000000000026 /* GoogleHealthClient.swift in Sources */,
+				AA0020070000000000000007 /* HealthDomain.swift in Sources */,
+				AA0020110000000000000011 /* HealthStateStore.swift in Sources */,
+				AA0020200000000000000020 /* AppKeychain.swift in Sources */,
+				AA0020310000000000000031 /* HealthSync.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0040080000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB00000000000000000001F5 /* DashboardTests.swift in Sources */,
+				DB000000000000000000012D /* DashboardHistory.swift in Sources */,
+				DB000000000000000000012E /* DashboardHistoryModel.swift in Sources */,
+				DB0000000000000000000190 /* MenuBarHealthView.swift in Sources */,
+				FC0000000000000000000203 /* HealthPanelController.swift in Sources */,
+				FC0000000000000000000202 /* HealthPanelView.swift in Sources */,
+				FC0000000000000000000201 /* HealthPanelModel.swift in Sources */,
+				DB0000000000000000000191 /* CompanionAppView.swift in Sources */,
+				AA0020470000000000000047 /* AppLifecycle.swift in Sources */,
+				AA0020460000000000000046 /* Build45MenuBarTests.swift in Sources */,
+				AA0020450000000000000045 /* HealthPresentation.swift in Sources */,
+				AA0020420000000000000042 /* HealthStateObserver.swift in Sources */,
+				AA0020390000000000000039 /* AppPreferences.swift in Sources */,
+				AA0020250000000000000025 /* GoogleHealthOAuth.swift in Sources */,
+				AA0020270000000000000027 /* GoogleHealthClient.swift in Sources */,
+				AA0020290000000000000029 /* Build3GoogleHealthTests.swift in Sources */,
+				AA0020300000000000000030 /* CompanionAppModel.swift in Sources */,
+				AA0020520000000000000052 /* HealthDataExport.swift in Sources */,
+				AA0020530000000000000053 /* HealthDataExportTests.swift in Sources */,
+				AA0020090000000000000009 /* HealthDomain.swift in Sources */,
+				AA0020100000000000000010 /* HealthDomainTests.swift in Sources */,
+				AA0020130000000000000013 /* HealthStateStore.swift in Sources */,
+				AA0020190000000000000019 /* Build2MockData.swift in Sources */,
+				AA0020220000000000000022 /* AppKeychain.swift in Sources */,
+				AA0020230000000000000023 /* HealthStateStoreTests.swift in Sources */,
+				AA0020330000000000000033 /* HealthSync.swift in Sources */,
+				AA0020360000000000000036 /* Build4SyncTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA0070010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0070020000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AA0070030000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA0010210000000000000021 /* Config/GoogleHealth.xcconfig */;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HeartDeskApp/HeartDeskApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 9;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "$(HEARTDESK_DEVELOPMENT_TEAM)";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HeartDeskApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HEARTDESK_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = HeartDesk;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		AA0070040000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA0010210000000000000021 /* Config/GoogleHealth.xcconfig */;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HeartDeskApp/HeartDeskApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 9;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "$(HEARTDESK_DEVELOPMENT_TEAM)";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HeartDeskApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HEARTDESK_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = HeartDesk;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		AA0070070000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.heartdesk.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		AA0070080000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.heartdesk.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA0060010000000000000001 /* Build configuration list for PBXProject "HeartDesk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0070010000000000000001 /* Debug */,
+				AA0070020000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0060020000000000000002 /* Build configuration list for PBXNativeTarget "HeartDesk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0070030000000000000003 /* Debug */,
+				AA0070040000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0060040000000000000004 /* Build configuration list for PBXNativeTarget "HeartDeskTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0070070000000000000007 /* Debug */,
+				AA0070080000000000000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000010000000000000001 /* Project object */;
+}
